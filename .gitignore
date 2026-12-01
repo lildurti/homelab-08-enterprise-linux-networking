@@ -1,0 +1,11 @@
+*.vdi
+*.vmdk
+*.vbox*
+*.ova
+*.ovf
+*.sav
+*.pem
+*.key
+.ssh/
+.env
+.DS_Store
